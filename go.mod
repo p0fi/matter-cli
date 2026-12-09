@@ -3,7 +3,7 @@ module github.com/p0fi/matter-cli
 go 1.26.2
 
 require (
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/charmbracelet/x/term v0.2.2
 	github.com/grandcat/zeroconf v1.0.0
 	github.com/mattn/go-isatty v0.0.24
