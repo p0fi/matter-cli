@@ -90,9 +90,9 @@ func epCategoryColor(ep TreeEndpoint) string {
 	switch {
 	case dtID == 0x0016: // Root Node
 		return "#E8EAF6" // light indigo
-	case dtID >= 0x0100 && dtID <= 0x0105: // Lighting & plugs
+	case dtID == 0x0100 || dtID == 0x0101, dtID >= 0x010A && dtID <= 0x010D: // Lighting & plugs
 		return "#FFF8E1" // light amber
-	case dtID >= 0x010A && dtID <= 0x010D, dtID == 0x0840, dtID == 0x0050: // Switches & controls
+	case dtID == 0x000F, dtID >= 0x0103 && dtID <= 0x0105, dtID == 0x0840, dtID == 0x0050: // Switches & controls
 		return "#E8F5E9" // light green
 	case dtID == 0x0202 || dtID == 0x0203: // Window coverings
 		return "#E3F2FD" // light blue
